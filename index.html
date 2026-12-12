@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[YOUR NAME] | Junior Software Developer</title>
+<meta name="description" content="Portfolio of [YOUR NAME], a fresh graduate seeking a Junior Software Developer role in the Philippines. Resume, certificates, and contact details.">
+<meta name="author" content="[YOUR NAME]">
+<meta property="og:title" content="[YOUR NAME] | Portfolio">
+<meta property="og:description" content="Fresh graduate seeking a Junior Software Developer role.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%233E7C59'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="#home">Buenafe, Ieou Gheo<span>.</span></a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="links" data-ic="menu"></button>
+    <ul class="links" id="links">
+      <li><a href="#about">About</a></li><li><a href="#goals">Goals</a></li><li><a href="#resume">Resume</a></li>
+      <li><a href="#certificates">Certificates</a></li><li><a href="#requirements">Requirements</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<!-- 1. HERO -->
+<section class="hero" id="home"><div class="wrap reveal">
+  <span class="pill eyebrow">Open to work</span>
+  <!-- EDIT HERE: name, title, tagline -->
+  <h1>Buenafe, Ieou Gheo</h1>
+  <h2>Aspiring Project Manager</h2>
+  <p>IT student who loves organizing teams, planning work, and getting projects done</p>
+  <div class="cta"><a class="btn" href="#resume">View Resume</a>
+</div></section>
+
+<!-- 2. ABOUT -->
+<section id="about"><div class="wrap">
+  <h2 class="sec-h reveal">About Me</h2><p class="sec-sub reveal">A little about who I am and how I work.</p>
+  <div class="about card reveal">
+    <div>
+      <!-- EDIT HERE: background -->
+      <p> Driven 4th-year IT student equipped with a strong understanding of Scrum and Kanban methodologies, seeking an IT internship to gain practical experience and develop professional skills.</p>
+      <h3>Strengths</h3>
+       <div class="tags"><!-- EDIT HERE: 3-5 strengths -->
+        <span class="pill">Organization</span><span class="pill">Communication</span><span class="pill">Teamwork</span><span class="pill">Problem solving</span><span class="pill">Attention to detail</span>
+      </div>
+      <h3>Values</h3>
+      <div class="tags"><!-- EDIT HERE: 3-4 values -->
+        <span class="pill">Integrity</span><span class="pill">Growth</span><span class="pill">Accountability</span><span class="pill">Collaboration</span>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 3. GOALS -->
+<section id="goals"><div class="wrap">
+  <h2 class="sec-h reveal">Career Goals</h2><p class="sec-sub reveal">Where I'm headed.</p>
+  <div class="grid3">
+    <article class="card goal reveal"><div class="ic" data-ic="trend"></div><h3>Short-term</h3><div class="when">1–2 years</div>
+      <p>Complete an IT internship, gain hands-on experience with Scrum and Kanban, and work as a project coordinator while earning my first credible project management certification.</p></article>
+    <article class="card goal reveal"><div class="ic" data-ic="flag"></div><h3>Long-term</h3><div class="when">5+ years</div>
+      <p>Become a certified project manager who leads teams and delivers projects on time and within scope.</p></article>
+    <article class="card goal reveal"><div class="ic" data-ic="target"></div><h3>Dream Role</h3><div class="when">The destination</div>
+      <p>Project Manager, leading teams that deliver great work.</p></article>
+  </div>
+</div></section>
+
+<!-- 4. RESUME -->
+<section id="resume"><div class="wrap">
+  <h2 class="sec-h reveal">Resume / CV</h2><p class="sec-sub reveal">Hover over the preview to open it.</p>
+  <div class="resume card reveal">
+    <button class="thumb loading" id="resumeThumb" aria-label="Open resume preview"></button>
+    <div>
+      <h3>Buenafe, Ieou Gheo — Resume</h3>
+      <p style="color:var(--muted);margin:.5rem 0 1.2rem">Education, skills, projects, and experience in one place. Hover over the preview to enlarge and open it.</p>
+      
+    </div>
+  </div>
+</div></section>
+
+<!-- 5. CERTIFICATES -->
+<section id="certificates"><div class="wrap">
+  <h2 class="sec-h reveal">Certificates</h2><p class="sec-sub reveal">Hover over a certificate to open it.</p>
+  <div class="certs" id="certGrid"></div>
+</div></section>
+
+<!-- 6. REQUIREMENTS -->
+<section id="requirements"><div class="wrap">
+  <h2 class="sec-h reveal">Pre-Employment Requirements</h2><p class="sec-sub reveal">Government ID numbers ready for onboarding.</p>
+  <div class="grid3" id="reqGrid"></div>
+  <p class="note reveal">Numbers are masked for privacy. Full details available upon request.</p>
+</div></section>
+
+<!-- 7. CONTACT -->
+<section id="contact"><div class="wrap">
+  <h2 class="sec-h reveal">Contact</h2><p class="sec-sub reveal">Let's talk about opportunities.</p>
+  <div class="contact" id="contactGrid"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> Buenafe, Ieou Gheo. All rights reserved.</span><a href="#home">Back to top. </a></div></footer>
+
+<!-- Contact modal (opens from Contact Me / Send me an email) -->
+<div class="dlg" id="cm" hidden>
+  <div class="card panel" role="dialog" aria-modal="true" aria-labelledby="cmTitle">
+    <button class="x" id="cmClose" type="button" aria-label="Close contact form" data-ic="x"></button>
+    <h2 id="cmTitle" style="font-size:1.4rem;margin-bottom:.3rem">Send me a message</h2>
+    <p style="color:var(--muted);margin-bottom:1.2rem;font-size:.95rem">Send me a note and I will get back to you soon.</p>
+    <form class="form" id="mailForm" novalidate>
+      <div class="hp" aria-hidden="true"><label>Leave this field empty<input type="text" name="botcheck" id="bot" tabindex="-1" autocomplete="off"></label></div>
+      <div class="field"><label for="fn">Name <span class="req-m">*</span></label>
+        <input id="fn" name="name" autocomplete="name" aria-describedby="err-name" aria-invalid="false"><p class="err" id="err-name"></p></div>
+      <div class="field"><label for="fe">Email <span class="req-m">*</span></label>
+        <input id="fe" name="email" type="email" autocomplete="email" aria-describedby="err-email" aria-invalid="false"><p class="err" id="err-email"></p></div>
+      <div class="field"><label for="fs">Subject <span class="opt">(optional)</span></label>
+        <input id="fs" name="subject" autocomplete="off"></div>
+      <div class="field"><label for="fm">Message <span class="req-m">*</span></label>
+        <textarea id="fm" name="message" rows="5" aria-describedby="err-message" aria-invalid="false"></textarea><p class="err" id="err-message"></p></div>
+      <button class="btn" type="submit" id="sendBtn"><span class="spin" aria-hidden="true"></span><span id="sendLbl">Send Message</span></button>
+      <div class="status" id="mailStatus" aria-live="polite"></div>
+      <p class="note" style="margin:0">Your details are only used to reply to your message.</p>
+    </form>
+  </div>
+</div>
+
+<!-- Reusable lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+  <div class="lb-bar">
+    <h2 id="lbTitle"></h2>
+    <button id="prev" aria-label="Previous document">Prev</button><button id="next" aria-label="Next document">Next</button>
+    <button id="zo" aria-label="Zoom out">−</button><span id="zl" aria-live="polite">100%</span><button id="zi" aria-label="Zoom in">+</button>
+    <a id="dl" download aria-label="Download PDF">Download</a>
+    <a id="tab" target="_blank" rel="noopener" aria-label="Open in new tab">New tab</a>
+    <button id="close" aria-label="Close viewer" data-ic="x"></button>
+  </div>
+  <div class="lb-body" id="lbBody"></div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
